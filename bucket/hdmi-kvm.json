@@ -10,11 +10,11 @@
     "architecture": {
         "64bit": {
             "url": "https://github.com/watanabe1115/hdmi-kvm/releases/download/v1.0.0/HdmiKvm-v1.0.0-win-x64.zip",
-            "hash": "sha256:5901ac9b454a011886100051ace4e4c8ef9c1a87799a8b1f8b5f534dd54296d6"
+            "hash": "sha256:d3276536ba0cbb1ab0de934fcc7ec7a1540a7d6cfca43a66564cd28373f134f0"
         },
         "arm64": {
             "url": "https://github.com/watanabe1115/hdmi-kvm/releases/download/v1.0.0/HdmiKvm-v1.0.0-win-arm64.zip",
-            "hash": "sha256:6f6e16954123e612b6d80f7047ea03eaabb1d41f2f8b529fa5bf7e95c921efc1"
+            "hash": "sha256:e76e7a1f993f1c23511eb45f118250fb2f9528cc0834d76a4a19e93c61ae087f"
         }
     },
     "bin": "HdmiKvm.exe",
