@@ -1,5 +1,5 @@
 {
-    "version": "1.0.0",
+    "version": "1.1.0",
     "description": "HDMIKVM - HDMIキャプチャボードとCH9329で別PCを操作するKVMアプリ",
     "homepage": "https://github.com/watanabe1115/hdmi-kvm",
     "license": "Unknown",
@@ -9,12 +9,12 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://github.com/watanabe1115/hdmi-kvm/releases/download/v1.0.0/HdmiKvm-v1.0.0-win-x64.zip",
-            "hash": "sha256:d3276536ba0cbb1ab0de934fcc7ec7a1540a7d6cfca43a66564cd28373f134f0"
+            "url": "https://github.com/watanabe1115/hdmi-kvm/releases/download/v1.1.0/HdmiKvm-v1.1.0-win-x64.zip",
+            "hash": "sha256:cc762ee1d1f3bbf5aa4a120d146809492cc1409089229a7b89f70ecd67e3ee91"
         },
         "arm64": {
-            "url": "https://github.com/watanabe1115/hdmi-kvm/releases/download/v1.0.0/HdmiKvm-v1.0.0-win-arm64.zip",
-            "hash": "sha256:e76e7a1f993f1c23511eb45f118250fb2f9528cc0834d76a4a19e93c61ae087f"
+            "url": "https://github.com/watanabe1115/hdmi-kvm/releases/download/v1.1.0/HdmiKvm-v1.1.0-win-arm64.zip",
+            "hash": "sha256:165bcc94eed03d1c0310b4a297d4b8cb3f17316baf69762630863103f84038c5"
         }
     },
     "bin": "HdmiKvm.exe",
